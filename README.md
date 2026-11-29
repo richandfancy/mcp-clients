@@ -1,7 +1,13 @@
 # mcp-clients
 
-Public OAuth client metadata documents for MCP clients (RFC 7591-style).
+Public OAuth Client ID Metadata Documents (CIMD) for MCP clients.
+
+## Requirements (Auth0 / Artlist)
+
+- Served over HTTPS as `Content-Type: application/json` (use GitHub Pages, not `raw.githubusercontent.com`)
+- `client_id` equals the document URL exactly
+- Loopback redirects need `"application_type": "native"`
 
 ## Clients
 
-- [Artlist MCP](./artlist-mcp-client.json) — `client_id` is the raw URL of that file.
+- [Artlist MCP](./artlist-mcp-client.json) — `https://richandfancy.github.io/mcp-clients/artlist-mcp-client.json`
