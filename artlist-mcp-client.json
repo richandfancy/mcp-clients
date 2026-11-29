@@ -2,8 +2,16 @@
   "client_id": "https://richandfancy.github.io/mcp-clients/artlist-mcp-client.json",
   "client_name": "Artlist MCP",
   "application_type": "native",
-  "redirect_uris": ["http://127.0.0.1:40217/oauth/callback"],
-  "grant_types": ["authorization_code", "refresh_token"],
-  "response_types": ["code"],
+  "redirect_uris": [
+    "http://127.0.0.1:40217/oauth/callback",
+    "http://localhost:40217/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
   "token_endpoint_auth_method": "none"
 }
